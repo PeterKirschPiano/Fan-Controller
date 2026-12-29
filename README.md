@@ -2,7 +2,7 @@
 ![Fertiger Camper Lüfter](Pictures-Videos/L%C3%BCfter%20-%20Top2.jpg#width=200)
 A custom fan controller. It is designed to be used with any custom Fan in a Camper Van to deliver air into or out of the Camper van.
 
-[![Demo-Video Vorschau](Pictures-Videos/poster.jpg)](https://github.com/PeterKirschPiano/Fan-Controller/blob/main/Pictures-Videos/L%C3%BCfter%20-%20Video-re.mp4)
+[![Demo-Video Vorschau](Pictures-Videos/poster.jpg)](https://github.com/PeterKirschPiano/Fan-Controller/blob/main/Pictures-Videos/luefter-video.mp4)
 
 ## Features
 - Inaudible PWM Frequency - 20khz
