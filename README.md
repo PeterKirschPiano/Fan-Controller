@@ -25,5 +25,4 @@ A custom fan controller. It is designed to be used with any custom Fan in a Camp
 ## Used Hardware
 - Arduino Nano
 - DS18B20 Temperature Sensor
-- PWM - Controller - Enter Name
-
+- IBT-2 - Motor Driver
