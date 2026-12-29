@@ -26,3 +26,4 @@ A custom fan controller. It is designed to be used with any custom Fan in a Camp
 - Arduino Nano
 - DS18B20 Temperature Sensor
 - IBT-2 - Motor Driver
+- Mini 360 Buck Converter 12v to 5v
