@@ -1,11 +1,21 @@
 # General
 A custom fan controller. It is designed to be used with any custom Fan in a Camper Van to deliver air into or out of the Camper van.
 ## Video + Pictures
-![Fertiger Camper Lüfter](Pictures-Videos/L%C3%BCfter%20-%20Top2.jpg#width=200)
-https://github.com/user-attachments/assets/86c07547-85e8-498a-86d3-217a4a757afe
+
+<table>
+  <tr>
+    <td valign="top">
+      <img src="Pictures-Videos/L%C3%BCfter%20-%20Top2.jpg" alt="Fertiger Camper Lüfter" width="250">
+    </td>
+    <td valign="top">
+      <video src="https://github.com/user-attachments/assets/86c07547-85e8-498a-86d3-217a4a757afe" controls width="420"></video>
+    </td>
+  </tr>
+</table>
 
 ## Features
 - Inaudible PWM Frequency - 20khz
+- Incremental Fan Speed - 0 - 100%
 - Manual Mode - Fan stops or starts at the press of a button
 - Directional Mode - Rotation direction of the fan can be changed at the press of a button
 - Thermostat Mode - Fan Starts > 20°C Ambient Temperature < Fan Stops
