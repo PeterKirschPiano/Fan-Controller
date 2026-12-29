@@ -9,3 +9,5 @@ A custom fan controller. It is designed to be used with any custom Fan in a Camp
 - Status indication - Flashing LED indicates operation mode
 - Custom PCB - centered around the widely available Arduino Nano 
 
+## Video
+[![Demo-Video Vorschau](Pictures-Videos/poster.jpg)](https://raw.githubusercontent.com/PeterKirschPiano/Fan-Controller/main/Pictures-Videos/Lüfter-Video-re.mp4)
