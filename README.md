@@ -1,4 +1,11 @@
 # General
-A Fan Controller that uses pwm of 20khz to be inaudible. 
-It controlls the fan and uses a DS18B20 to check the surrounding temperature. 
-The Controller allows for a Thermostate Mode indicated by a flashing LED.
+A custom fan controller. It is designed to be used with any custom Fan in a Camper Van to deliver air into or out of the Camper van. 
+
+## Features
+- Inaudible PWM Frequency - 20khz
+- Manual Mode - Fan stops or starts at the press of a button
+- Directional Mode - Rotation direction of the fan can be changed at the press of a button
+- Thermostat Mode - Fan Starts > 20°C Ambient Temperature < Fan Stops
+- Status indication - Flashing LED indicates operation mode
+- Custom PCB - centered around the widely available Arduino Nano 
+
