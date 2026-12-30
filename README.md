@@ -5,7 +5,7 @@ A custom fan controller. It is designed to be used with any custom Fan in a Camp
 <table>
   <tr>
     <td valign="top">
-      <img src="Pictures-Videos/Luefter - Top2.jpg" alt="Fertiger Camper Luefter" width="400">
+      <img src="media/Luefter%20-%20Top2.jpg" alt="Fertiger Camper Luefter" width="400">
     </td>
     <td valign="top">
       <video src="https://github.com/user-attachments/assets/86c07547-85e8-498a-86d3-217a4a757afe" controls width="400"></video>
