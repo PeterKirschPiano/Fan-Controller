@@ -16,10 +16,10 @@ A custom fan controller. It is designed to be used with any custom Fan in a Camp
 ## Features
 - Inaudible PWM Frequency - 20khz
 - Incremental Fan Speed - 0 - 100%
-- Manual Mode - Fan stops or starts at the press of a button
-- Directional Mode - Rotation direction of the fan can be changed at the press of a button
-- Thermostat Mode - Fan Starts > 20°C Ambient Temperature < Fan Stops
+- Directional Change - Rotation direction of the fan can be changed at the press of a button
 - Status indication - Flashing LED indicates operation mode
+- Manual Mode - Fan stops or starts at the press of a button
+- Thermostat Mode - Fan Starts > 20°C Ambient Temperature < Fan Stops
 - Custom PCB - centered around the widely available Arduino Nano
 
 ## Used Hardware
